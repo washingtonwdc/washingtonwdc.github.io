@@ -42,7 +42,7 @@ h1{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(2.3rem,5.4vw,3
 .btn.primary{background:var(--signal);border-color:var(--signal);color:#fff}
 .btn.primary:hover{background:#c94c1d}
 .badge{border:1.5px solid var(--line);padding:14px;text-align:center;align-self:start;background:#fbfcfd}
-.badge img{width:100%;max-width:260px;aspect-ratio:1;object-fit:contain;display:block;margin:0 auto}
+.badge img{width:100%;max-width:260px;aspect-ratio:1;object-fit:cover;display:block;margin:0 auto;border-radius:50%;-webkit-mask-image:radial-gradient(circle,#000 62%,transparent 72%);mask-image:radial-gradient(circle,#000 62%,transparent 72%)}
 .badge figcaption{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--muted);margin-top:12px;line-height:1.7}
 .badge figcaption b{color:var(--ink);font-size:.92rem}
 .perf{border-top:2px dashed var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
