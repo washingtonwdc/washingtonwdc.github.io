@@ -5,71 +5,90 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Washington Dias — Suporte em TI, Python e IA</title>
 <meta name="description" content="Washington Dias, técnico de suporte em TI N2 em Recife. Automação com Python, agentes de IA e sistemas que reduzem trabalho manual em operações de suporte.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#070b12; --bg2:#0b1220; --card:#0e1626; --line:#1c2a44;
-  --text:#e8eef7; --muted:#9fb0c7; --cyan:#22d3ee; --lime:#a3e635;
-  --radius:16px;
+  --paper:#eef2f5; --sheet:#ffffff; --ink:#14202e; --muted:#54687c;
+  --line:#c9d4df; --signal:#e85d26; --teal:#0e7c7b; --amber:#b97d10;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
-a{color:var(--cyan);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header{position:sticky;top:0;background:rgba(7,11,18,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
-nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:10px}
-.logo{font-weight:800;letter-spacing:.5px}
-.logo span{color:var(--lime)}
-nav ul{display:flex;gap:22px;list-style:none;flex-wrap:wrap}
-nav ul a{color:var(--muted);font-size:.95rem}
-nav ul a:hover{color:var(--text);text-decoration:none}
-.hero{padding:84px 0 64px;background:radial-gradient(900px 420px at 15% -10%,rgba(34,211,238,.16),transparent 60%),radial-gradient(700px 380px at 90% 0%,rgba(163,230,53,.10),transparent 60%)}
-.hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:48px;align-items:center}
-.kicker{color:var(--lime);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
-h1{font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.12;margin:14px 0 18px}
-h1 em{font-style:normal;color:var(--cyan)}
-.lead{color:var(--muted);font-size:1.12rem;max-width:620px}
-.cta{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;border:1px solid var(--line);color:var(--text)}
-.btn:hover{text-decoration:none;border-color:var(--cyan)}
-.btn.primary{background:var(--cyan);color:#04222b;border-color:var(--cyan)}
-.btn.primary:hover{background:#67e8f9}
-.photo{text-align:center}
-.photo img{width:min(300px,80%);border-radius:24px;border:2px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.5)}
-.photo figcaption{color:var(--muted);font-size:.9rem;margin-top:12px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-align:center}
-.stat b{display:block;font-size:1.7rem;color:var(--lime)}
-.stat span{color:var(--muted);font-size:.88rem}
-section{padding:64px 0}
-section.alt{background:var(--bg2)}
-h2{font-size:1.9rem;margin-bottom:8px}
-.sub{color:var(--muted);margin-bottom:34px;max-width:720px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column;gap:10px}
-.card h3{font-size:1.15rem}
-.card p{color:var(--muted);font-size:.97rem;flex:1}
-.tags{display:flex;gap:8px;flex-wrap:wrap}
-.tag{font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--muted)}
-.card .links{font-weight:700;font-size:.95rem}
-.timeline{border-left:2px solid var(--line);padding-left:28px;display:grid;gap:30px}
-.job{position:relative}
-.job::before{content:"";position:absolute;left:-37px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--cyan);border:3px solid var(--bg)}
-.job h3{font-size:1.1rem}
-.job .where{color:var(--cyan);font-weight:600}
-.job .when{color:var(--muted);font-size:.9rem}
-.job p{color:var(--muted);margin-top:6px;max-width:760px}
-.skills{display:flex;gap:10px;flex-wrap:wrap}
-.skill{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.95rem}
-.contact{text-align:center}
-.contact .lead{margin:0 auto}
-footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem;text-align:center}
-@media(max-width:820px){
-  .hero-grid{grid-template-columns:1fr}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .photo{order:-1}
+body{background:var(--paper);color:var(--ink);font-family:"Source Sans 3",system-ui,sans-serif;line-height:1.55;font-size:17px}
+a{color:var(--teal);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--signal);outline-offset:2px}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+.mono{font-family:"IBM Plex Mono",monospace}
+header{border-bottom:2px solid var(--ink);background:var(--paper)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:14px;flex-wrap:wrap}
+.logo{font-family:Archivo,sans-serif;font-weight:900;font-size:1.15rem;letter-spacing:-.02em}
+.logo span{color:var(--signal)}
+nav ul{display:flex;gap:24px;list-style:none;flex-wrap:wrap}
+nav ul a{color:var(--ink);text-decoration:none;font-weight:600}
+nav ul a:hover{color:var(--signal)}
+.hero{padding:52px 0 70px}
+.ticket{background:var(--sheet);border:2px solid var(--ink);box-shadow:10px 10px 0 var(--ink)}
+.ticket-bar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;background:var(--ink);color:#fff;padding:10px 20px;font-family:"IBM Plex Mono",monospace;font-size:.85rem}
+.status{color:#ffb59a;font-weight:600}
+.ticket-body{display:grid;grid-template-columns:1.55fr .75fr;gap:44px;padding:42px 44px 38px}
+.field{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--muted);margin-bottom:18px}
+.field b{color:var(--ink)}
+h1{font-family:Archivo,sans-serif;font-weight:900;font-size:clamp(2.3rem,5.4vw,3.9rem);line-height:1.02;letter-spacing:-.025em;margin-bottom:20px}
+.lead{font-size:1.14rem;color:#2c3e52;max-width:34em}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:11px 20px;border:2px solid var(--ink);font-weight:700;color:var(--ink);text-decoration:none;background:var(--sheet)}
+.btn:hover{background:var(--ink);color:#fff}
+.btn.primary{background:var(--signal);border-color:var(--signal);color:#fff}
+.btn.primary:hover{background:#c94c1d}
+.badge{border:1.5px solid var(--line);padding:14px;text-align:center;align-self:start;background:#fbfcfd}
+.badge img{width:100%;max-width:260px;aspect-ratio:1;object-fit:cover;display:block;margin:0 auto}
+.badge figcaption{font-family:"IBM Plex Mono",monospace;font-size:.8rem;color:var(--muted);margin-top:12px;line-height:1.7}
+.badge figcaption b{color:var(--ink);font-size:.92rem}
+.perf{border-top:2px dashed var(--line);display:grid;grid-template-columns:repeat(4,1fr)}
+.perf div{padding:18px 20px;border-right:1px solid var(--line)}
+.perf div:last-child{border-right:none}
+.perf b{font-family:Archivo,sans-serif;font-size:1.65rem;font-weight:900;display:block;line-height:1.1}
+.perf span{color:var(--muted);font-size:.9rem}
+section{padding:66px 0}
+h2{font-family:Archivo,sans-serif;font-weight:900;font-size:2rem;letter-spacing:-.02em;margin-bottom:10px}
+.intro{color:var(--muted);max-width:38em;margin-bottom:36px}
+.rows{border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:110px 1fr 230px;gap:26px;padding:26px 4px;border-bottom:1px solid var(--line);align-items:start}
+.row .no{font-family:"IBM Plex Mono",monospace;color:var(--signal);font-weight:600;padding-top:4px}
+.row h3{font-family:Archivo,sans-serif;font-size:1.25rem;margin-bottom:6px}
+.row p{color:#33475e;max-width:36em}
+.row .meta{font-family:"IBM Plex Mono",monospace;font-size:.83rem;color:var(--muted);line-height:1.9}
+.row .meta a{font-weight:600}
+.prio{display:inline-block;border:1.5px solid var(--teal);color:var(--teal);padding:0 8px;font-weight:600}
+.log{border-left:3px solid var(--ink);padding-left:30px;display:grid;gap:34px}
+.entry{position:relative}
+.entry::before{content:"";position:absolute;left:-39px;top:7px;width:13px;height:13px;background:var(--signal);border:2px solid var(--paper)}
+.entry .when{font-family:"IBM Plex Mono",monospace;font-size:.83rem;color:var(--muted)}
+.entry h3{font-family:Archivo,sans-serif;font-size:1.2rem;margin:2px 0}
+.entry .where{color:var(--teal);font-weight:700}
+.entry p{color:#33475e;max-width:40em;margin-top:5px}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.study{padding:20px 0;border-bottom:1px solid var(--line)}
+.study h3{font-family:Archivo,sans-serif;font-size:1.08rem}
+.study p{color:var(--muted)}
+.study .when{font-family:"IBM Plex Mono",monospace;font-size:.82rem;color:var(--amber);font-weight:600}
+.tools{margin-top:44px;background:var(--ink);color:#e8eef4;padding:30px 34px}
+.tools h3{font-family:Archivo,sans-serif;margin-bottom:12px}
+.tools p{font-family:"IBM Plex Mono",monospace;font-size:.92rem;line-height:2;color:#b9c9da}
+.contact{background:var(--sheet);border:2px solid var(--ink);box-shadow:10px 10px 0 var(--teal);padding:44px;text-align:left}
+.contact p{color:#33475e;max-width:36em}
+.domains{margin-top:26px;font-family:"IBM Plex Mono",monospace;font-size:.9rem;color:var(--muted)}
+footer{padding:30px 0 40px;color:var(--muted);font-size:.92rem;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+@media(max-width:840px){
+  .ticket-body{grid-template-columns:1fr;padding:30px 24px}
+  .perf{grid-template-columns:1fr 1fr}
+  .perf div{border-bottom:1px solid var(--line)}
+  .row{grid-template-columns:1fr;gap:8px}
+  .cols{grid-template-columns:1fr}
+  .contact{padding:30px 24px}
 }
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -79,7 +98,7 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
       <div class="logo">washington<span>wdc</span></div>
       <ul>
         <li><a href="#projetos">Projetos</a></li>
-        <li><a href="#experiencia">Experiência</a></li>
+        <li><a href="#historico">Histórico</a></li>
         <li><a href="#formacao">Formação</a></li>
         <li><a href="#contato">Contato</a></li>
       </ul>
@@ -89,110 +108,128 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 
 <div class="hero">
   <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <p class="kicker">Recife · Pernambuco</p>
-        <h1>Suporte N2 que <em>automatiza</em> o próprio trabalho.</h1>
-        <p class="lead">Sou Washington Dias, técnico de suporte em TI com mais de 10 anos de operação. No dia a dia, resolvo chamados no GLPI; fora da fila, construo sistemas em Python e agentes de IA que eliminam o trabalho manual do suporte — inventário, localização de setores, triagem e relatórios.</p>
-        <div class="cta">
-          <a class="btn primary" href="#projetos">Ver projetos</a>
-          <a class="btn" href="https://github.com/washingtonwdc" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/washingtondiascosta/" target="_blank" rel="noopener">LinkedIn</a>
-        </div>
+    <article class="ticket">
+      <div class="ticket-bar">
+        <span>CHAMADO Nº 001 — PORTFÓLIO</span>
+        <span class="status">STATUS: ABERTO A OPORTUNIDADES</span>
       </div>
-      <figure class="photo">
-        <img src="https://github.com/washingtonwdc.png" alt="Foto de Washington Dias">
-        <figcaption>Vibecoder · Técnico de Suporte em TI · Python · AWS · IA Agêntica</figcaption>
-      </figure>
-    </div>
-    <div class="stats">
-      <div class="stat"><b>10+</b><span>anos em suporte e operações</span></div>
-      <div class="stat"><b>1.300+</b><span>horas de certificações</span></div>
-      <div class="stat"><b>109</b><span>licenças e certificados</span></div>
-      <div class="stat"><b>174</b><span>setores mapeados em sistema próprio</span></div>
-    </div>
+      <div class="ticket-body">
+        <div>
+          <p class="field">SOLICITANTE: <b>Washington Dias</b> · LOCAL: <b>Recife, Pernambuco</b> · FILA: <b>Suporte N2 / Python / IA</b></p>
+          <h1>Quem resolve o chamado também pode aposentar o chamado.</h1>
+          <p class="lead">Trabalho com suporte em TI há mais de 10 anos. Hoje atendo a fila N2 no GLPI e, entre um incidente e outro, construo os sistemas que fazem a fila andar mais rápido: inventário consultável, mapa de setores, triagem automática e relatórios sem planilha manual.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projetos">Ver os sistemas</a>
+            <a class="btn" href="https://github.com/washingtonwdc" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/washingtondiascosta/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <figure class="badge">
+          <img src="https://github.com/washingtonwdc.png" alt="Foto de Washington Dias">
+          <figcaption><b>WASHINGTON DIAS</b><br>Técnico de Suporte em TI N2<br>Python · AWS · IA Agêntica</figcaption>
+        </figure>
+      </div>
+      <div class="perf">
+        <div><b>10+ anos</b><span>de suporte e operações</span></div>
+        <div><b>174</b><span>setores mapeados em sistema próprio</span></div>
+        <div><b>1.300+ h</b><span>de cursos e certificações</span></div>
+        <div><b>109</b><span>licenças e certificados</span></div>
+      </div>
+    </article>
   </div>
 </div>
 
 <section id="projetos">
   <div class="wrap">
-    <h2>Projetos em uso</h2>
-    <p class="sub">Nada aqui é exercício de curso. São sistemas construídos para problemas reais de uma operação de suporte — e que continuam no ar.</p>
-    <div class="grid">
-      <article class="card">
-        <h3>Inventário DPZ</h3>
-        <p>Controle de equipamentos de TI com busca rápida por patrimônio, setor e responsável. Nasceu da planilha de inventário que ninguém conseguia consultar na hora do chamado.</p>
-        <div class="tags"><span class="tag">Inventário</span><span class="tag">Busca rápida</span><span class="tag">Operação de suporte</span></div>
-        <p class="links"><a href="https://inventariodpz.site/" target="_blank" rel="noopener">inventariodpz.site ↗</a></p>
+    <h2>Sistemas que saíram da fila</h2>
+    <p class="intro">Cada projeto abaixo começou como um incômodo repetido da operação. Nenhum é exercício de curso; todos estão no ar ou em uso.</p>
+    <div class="rows">
+      <article class="row">
+        <div class="no">PRJ-01</div>
+        <div>
+          <h3>Inventário DPZ</h3>
+          <p>A planilha de equipamentos virou sistema de consulta: busca por patrimônio, setor e responsável na hora em que o chamado chega, sem abrir arquivo nenhum.</p>
+        </div>
+        <div class="meta"><span class="prio">EM USO</span><br><a href="https://inventariodpz.site/" target="_blank" rel="noopener">inventariodpz.site</a></div>
       </article>
-      <article class="card">
-        <h3>Localização de Setores</h3>
-        <p>Mapa consultável dos 174 setores atendidos: onde fica, quem responde e como chegar. O técnico novo para de perguntar no corredor e passa a consultar.</p>
-        <div class="tags"><span class="tag">174 setores</span><span class="tag">Consulta rápida</span></div>
-        <p class="links"><a href="https://setor.site/" target="_blank" rel="noopener">setor.site ↗</a></p>
+      <article class="row">
+        <div class="no">PRJ-02</div>
+        <div>
+          <h3>Localização de Setores</h3>
+          <p>Os 174 setores atendidos, consultáveis em segundos: onde fica e quem responde. Técnico novo para de perguntar no corredor.</p>
+        </div>
+        <div class="meta"><span class="prio">EM USO</span><br><a href="https://setor.site/" target="_blank" rel="noopener">setor.site</a></div>
       </article>
-      <article class="card">
-        <h3>Suporte Técnico — DPZ</h3>
-        <p>Helpdesk próprio para organizar demandas internas, com registro e acompanhamento do atendimento fora da fila principal.</p>
-        <div class="tags"><span class="tag">Helpdesk</span><span class="tag">Fluxo de atendimento</span></div>
-        <p class="links"><a href="https://github.com/washingtonwdc" target="_blank" rel="noopener">Ver no GitHub ↗</a></p>
+      <article class="row">
+        <div class="no">PRJ-03</div>
+        <div>
+          <h3>Suporte Técnico — DPZ</h3>
+          <p>Helpdesk próprio para demandas internas, com registro e acompanhamento fora da fila principal.</p>
+        </div>
+        <div class="meta"><span class="prio">EM USO</span><br>fluxo de atendimento</div>
       </article>
-      <article class="card">
-        <h3>Cânon Crítico Bíblico</h3>
-        <p>Catálogo pesquisável com 8.405 entradas sobre contradições, erros e tensões do texto bíblico, com trilhas guiadas, glossário e linha do tempo. React, Vite e TypeScript.</p>
-        <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">8.405 entradas</span></div>
-        <p class="links"><a href="https://github.com/washingtonwdc/canon-critico-biblico" target="_blank" rel="noopener">Repositório ↗</a></p>
+      <article class="row">
+        <div class="no">PRJ-04</div>
+        <div>
+          <h3>Cânon Crítico Bíblico</h3>
+          <p>Catálogo pesquisável de 8.405 entradas sobre contradições e tensões do texto bíblico, com trilhas guiadas, glossário e linha do tempo.</p>
+        </div>
+        <div class="meta">React · TypeScript<br><a href="https://github.com/washingtonwdc/canon-critico-biblico" target="_blank" rel="noopener">repositório</a></div>
       </article>
-      <article class="card">
-        <h3>Vox Dados</h3>
-        <p>Pipeline em Python que gera documentários verticais de dados: roteiro, narração neural em português, gráficos animados e vídeo final em 1080×1920, sem edição manual.</p>
-        <div class="tags"><span class="tag">Python</span><span class="tag">Narração neural</span><span class="tag">Vídeo 9:16</span></div>
-        <p class="links"><a href="https://github.com/washingtonwdc" target="_blank" rel="noopener">Ver no GitHub ↗</a></p>
+      <article class="row">
+        <div class="no">PRJ-05</div>
+        <div>
+          <h3>Vox Dados</h3>
+          <p>Pipeline em Python que entrega documentário vertical pronto: roteiro, narração neural em português, gráficos animados e vídeo 1080×1920 sem edição manual.</p>
+        </div>
+        <div class="meta">Python · narração neural<br>vídeo 9:16</div>
       </article>
-      <article class="card">
-        <h3>Automações e agentes</h3>
-        <p>Workflows com n8n, integrações com APIs e webhooks, extrator de PDF e agentes de IA aplicados a triagem de chamados e relatórios operacionais.</p>
-        <div class="tags"><span class="tag">n8n</span><span class="tag">APIs REST</span><span class="tag">IA agêntica</span></div>
-        <p class="links"><a href="https://github.com/washingtonwdc" target="_blank" rel="noopener">Ver no GitHub ↗</a></p>
+      <article class="row">
+        <div class="no">PRJ-06</div>
+        <div>
+          <h3>Automações e agentes</h3>
+          <p>Workflows em n8n, integrações com APIs e webhooks, extrator de PDF e agentes de IA para triagem de chamados e relatórios.</p>
+        </div>
+        <div class="meta">n8n · APIs REST<br><a href="https://github.com/washingtonwdc" target="_blank" rel="noopener">github.com/washingtonwdc</a></div>
       </article>
     </div>
   </div>
 </section>
 
-<section id="experiencia" class="alt">
+<section id="historico">
   <div class="wrap">
-    <h2>Experiência</h2>
-    <p class="sub">Trajetória construída dentro da operação: da bancada e da rede local à supervisão de equipes 24/7 e ao suporte N2 com automação.</p>
-    <div class="timeline">
-      <div class="job">
+    <h2>Histórico do atendimento</h2>
+    <p class="intro">Da bancada e da rede local à supervisão de equipes 24/7, até o suporte N2 com automação.</p>
+    <div class="log">
+      <div class="entry">
+        <p class="when">OUT. 2025 — ATUAL</p>
         <h3>Técnico de Suporte em TI N2</h3>
-        <p class="where">PRONET Tecnologia — alocado na Secretaria de Educação de Pernambuco</p>
-        <p class="when">Out. 2025 — atual</p>
-        <p>Incidentes e requisições com controle de SLA no GLPI e no Citsmart. Automação operacional em Python para triagem de chamados e relatórios. Suporte a redes locais, cabeamento estruturado, roteadores, switches e impressoras.</p>
+        <p class="where">PRONET Tecnologia, alocado na Secretaria de Educação de Pernambuco</p>
+        <p>Incidentes e requisições com controle de SLA no GLPI e no Citsmart. Automação em Python para triagem e relatórios. Redes locais, cabeamento estruturado, roteadores, switches e impressoras.</p>
       </div>
-      <div class="job">
+      <div class="entry">
+        <p class="when">ATUAL</p>
         <h3>Projetos de automação com n8n</h3>
         <p class="where">Freelance</p>
-        <p class="when">Atual</p>
-        <p>Workflows low-code com n8n e integrações com APIs e webhooks para clientes em plataformas de trabalho remoto.</p>
+        <p>Workflows low-code e integrações com APIs e webhooks para clientes remotos.</p>
       </div>
-      <div class="job">
+      <div class="entry">
+        <p class="when">2021 — 2023</p>
         <h3>Supervisor de Videomonitoramento</h3>
         <p class="where">Avantia Segurança e Engenharia</p>
-        <p class="when">Jan. 2021 — Dez. 2023</p>
-        <p>Supervisão de equipes 24/7: qualidade operacional, desempenho, escalas e gestão de crises.</p>
+        <p>Equipes 24/7: qualidade operacional, desempenho, escalas e gestão de crises.</p>
       </div>
-      <div class="job">
+      <div class="entry">
+        <p class="when">2013 — 2021</p>
         <h3>Operador de Videomonitoramento</h3>
         <p class="where">Avantia Segurança e Engenharia</p>
-        <p class="when">Jan. 2013 — Dez. 2021</p>
-        <p>Monitoramento de câmeras urbanas, identificação de anomalias e suporte aos terminais.</p>
+        <p>Câmeras urbanas, identificação de anomalias e suporte aos terminais.</p>
       </div>
-      <div class="job">
-        <h3>Técnico em Sistemas de Informação</h3>
-        <p class="where">Revita Soluções Ambientais · Mercantil Evafran · Alluse Comércio e Indústria</p>
+      <div class="entry">
         <p class="when">2009 — 2013</p>
-        <p>Manutenção de hardware e redes, backups, suporte a sistemas internos, infraestrutura de TI, PDVs e sistemas de estoque e vendas.</p>
+        <h3>Técnico em Sistemas de Informação</h3>
+        <p class="where">Revita · Mercantil Evafran · Alluse</p>
+        <p>Hardware, redes, backups, sistemas internos, PDVs e estoque.</p>
       </div>
     </div>
   </div>
@@ -201,72 +238,66 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 <section id="formacao">
   <div class="wrap">
     <h2>Formação</h2>
-    <p class="sub">Duas graduações, duas pós-graduações e uma prateleira de certificações que continua crescendo.</p>
-    <div class="grid">
-      <article class="card">
+    <p class="intro">Duas graduações, duas pós-graduações e estudo contínuo — a lista de certificados passa de cem.</p>
+    <div class="cols">
+      <div class="study">
+        <p class="when">2023 — 2025 · CONCLUÍDO</p>
         <h3>Análise e Desenvolvimento de Sistemas</h3>
-        <p>Graduação concluída no Centro Universitário União das Américas Descomplica.</p>
-        <div class="tags"><span class="tag">2023 — 2025</span><span class="tag">Concluído</span></div>
-      </article>
-      <article class="card">
+        <p>Centro Universitário União das Américas Descomplica.</p>
+      </div>
+      <div class="study">
+        <p class="when">420H · CONCLUÍDA EM 2026</p>
         <h3>BI, Big Data e Inteligência Artificial</h3>
-        <p>Pós-graduação de 420 horas concluída no CENES / Faculdade Focus.</p>
-        <div class="tags"><span class="tag">420h</span><span class="tag">Concluída em 2026</span></div>
-      </article>
-      <article class="card">
+        <p>Pós-graduação no CENES / Faculdade Focus.</p>
+      </div>
+      <div class="study">
+        <p class="when">EM ANDAMENTO · PROUNI 100%</p>
         <h3>Desenvolvimento Mobile</h3>
-        <p>Segunda graduação, em andamento na Faculdade Anhanguera, com bolsa integral do Prouni.</p>
-        <div class="tags"><span class="tag">Em andamento</span><span class="tag">Prouni 100%</span></div>
-      </article>
-      <article class="card">
+        <p>Segunda graduação, na Faculdade Anhanguera.</p>
+      </div>
+      <div class="study">
+        <p class="when">EM ANDAMENTO</p>
         <h3>Desenvolvimento Fullstack</h3>
-        <p>Segunda pós-graduação, em andamento no CENES / Faculdade Focus.</p>
-        <div class="tags"><span class="tag">Em andamento</span></div>
-      </article>
-      <article class="card">
-        <h3>DevOps Fast — CESAR School</h3>
-        <p>Formação prática em DevOps concluída em 2025.</p>
-        <div class="tags"><span class="tag">DevOps</span><span class="tag">2025</span></div>
-      </article>
-      <article class="card">
+        <p>Segunda pós-graduação, no CENES / Faculdade Focus.</p>
+      </div>
+      <div class="study">
+        <p class="when">2025</p>
+        <h3>DevOps Fast</h3>
+        <p>Formação prática na CESAR School.</p>
+      </div>
+      <div class="study">
+        <p class="when">1.300+ HORAS</p>
         <h3>Certificações</h3>
-        <p>Mais de 1.300 horas em cursos e certificações de Google, AWS, Stanford, IBM, Duke e DeepLearning.AI, entre outras.</p>
-        <div class="tags"><span class="tag">109 certificados</span><span class="tag">Google</span><span class="tag">AWS</span></div>
-      </article>
+        <p>Google, AWS, Stanford, IBM, Duke e DeepLearning.AI, entre outras.</p>
+      </div>
     </div>
-    <h2 style="margin-top:56px">Ferramentas do dia a dia</h2>
-    <p class="sub">O que uso para resolver chamado, automatizar rotina e colocar sistema no ar.</p>
-    <div class="skills">
-      <span class="skill">Python</span><span class="skill">SQL</span><span class="skill">JavaScript</span>
-      <span class="skill">HTML5/CSS3</span><span class="skill">Bash</span><span class="skill">PowerShell</span>
-      <span class="skill">n8n</span><span class="skill">Docker</span><span class="skill">LangChain</span>
-      <span class="skill">APIs REST</span><span class="skill">GLPI</span><span class="skill">Power BI</span>
-      <span class="skill">PostgreSQL</span><span class="skill">Pandas</span><span class="skill">AWS</span>
-      <span class="skill">Terraform</span><span class="skill">Azure</span><span class="skill">Linux</span>
-      <span class="skill">Redes TCP/IP</span><span class="skill">Gestão de incidentes</span>
+    <div class="tools">
+      <h3>Caixa de ferramentas</h3>
+      <p>python · sql · javascript · html/css · bash · powershell · n8n · docker · langchain · apis rest · glpi · power bi · postgresql · pandas · aws · terraform · azure · linux · redes tcp/ip · gestão de incidentes</p>
     </div>
   </div>
 </section>
 
-<section id="contato" class="alt contact">
+<section id="contato">
   <div class="wrap">
-    <h2>Vamos conversar</h2>
-    <p class="lead">Aberto a oportunidades remotas e em Recife em suporte em TI, dados, Python, DevOps e IA. O caminho mais rápido é o e-mail ou o LinkedIn.</p>
-    <div class="cta" style="justify-content:center">
-      <a class="btn primary" href="mailto:washingtonwdc@gmail.com">washingtonwdc@gmail.com</a>
-      <a class="btn" href="https://www.linkedin.com/in/washingtondiascosta/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/washingtonwdc" target="_blank" rel="noopener">GitHub</a>
+    <div class="contact">
+      <h2>Abrir um chamado comigo</h2>
+      <p>Procuro oportunidades remotas ou em Recife em suporte em TI, dados, Python, DevOps e IA. E-mail e LinkedIn são os canais mais rápidos.</p>
+      <div class="actions">
+        <a class="btn primary" href="mailto:washingtonwdc@gmail.com">Enviar e-mail</a>
+        <a class="btn" href="https://www.linkedin.com/in/washingtondiascosta/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/washingtonwdc" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="domains"><a href="https://washingtonwdc.tech">washingtonwdc.tech</a> · <a href="https://washingtonwdc.github.io">washingtonwdc.github.io</a> · <a href="privacidade.html">privacidade</a></p>
     </div>
-    <p style="margin-top:26px;color:var(--muted)">
-      <a href="https://washingtonwdc.tech">washingtonwdc.tech</a> ·
-      <a href="https://washingtonwdc.github.io">washingtonwdc.github.io</a> ·
-      <a href="privacidade.html">Privacidade</a>
-    </p>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">Washington Dias — Recife, Pernambuco, Brasil</div>
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+    <span>Washington Dias — Recife, Pernambuco, Brasil</span>
+    <span class="mono">chamado nº 001 · sem SLA, respondo rápido</span>
+  </div>
 </footer>
 </body>
 </html>
