@@ -1,0 +1,5 @@
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var st=document.createElement('style');st.textContent='.wd-anim{width:180px;max-width:55vw;height:auto;display:block;margin:14px 0;animation:wdFloat 6s ease-in-out infinite}@keyframes wdFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}';document.head.appendChild(st);
+var map=[[/hist|formac|trajet/i,'/line-chart-isometric.svg'],[/especial|skill/i,'/cloud-sync-line.svg'],[/metodo|método|trabalho/i,'/product-launch-isometric.svg'],[/codigo|código|aberto/i,'/ai-chatbot.svg'],[/projeto/i,'/donut-chart-isometric.svg'],[/contato/i,'/email-sent-isometric.svg']];
+function run(){document.querySelectorAll('h2').forEach(function(h){if(h.dataset.wd)return;for(var i=0;i<map.length;i++){if(map[i][0].test(h.textContent)){h.dataset.wd=1;var img=document.createElement('img');img.src=map[i][1];img.alt='';img.className='wd-anim';img.loading='lazy';h.insertAdjacentElement('afterend',img);break}}})}
+new MutationObserver(run).observe(document.body,{childList:true,subtree:true});run();setTimeout(run,1500);})();
