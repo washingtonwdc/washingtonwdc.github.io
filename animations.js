@@ -1,5 +1,9 @@
-(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-var st=document.createElement('style');st.textContent='.wd-anim{width:180px;max-width:55vw;height:auto;display:block;margin:14px 0;animation:wdFloat 6s ease-in-out infinite}@keyframes wdFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}';document.head.appendChild(st);
-var map=[[/hist|formac|trajet/i,'/animations/timeline.svg'],[/especial|skill/i,'/animations/network.svg'],[/metodo|método|trabalho/i,'/animations/launch.svg'],[/codigo|código|aberto/i,'/animations/robot-ai.svg'],[/projeto/i,'/animations/projects.svg'],[/contato/i,'/animations/contact.svg']];
-function run(){document.querySelectorAll('h2').forEach(function(h){if(h.dataset.wd)return;for(var i=0;i<map.length;i++){if(map[i][0].test(h.textContent)){h.dataset.wd=1;var img=document.createElement('img');img.src=map[i][1];img.alt='';img.className='wd-anim';img.loading='lazy';h.insertAdjacentElement('afterend',img);break}}})}
-new MutationObserver(run).observe(document.body,{childList:true,subtree:true});run();setTimeout(run,1500);})();
+(function(){
+var files=['/animations/timeline.svg','/animations/network.svg','/animations/launch.svg','/animations/robot-ai.svg','/animations/projects.svg','/animations/contact.svg'];
+var st=document.createElement('style');st.textContent='.wd-anim{width:180px;max-width:55vw;height:auto;display:block;margin:14px 0}.wd-paused .wd-anim *{animation-play-state:paused!important}';document.head.appendChild(st);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('wd-paused');
+var done=false;
+function run(){if(done)return;var secs=document.querySelectorAll('section');if(secs.length<3)return;done=true;
+secs.forEach(function(sec,i){var f=files[i-1];if(!f)return;fetch(f).then(function(r){return r.text()}).then(function(t){var d=document.createElement('div');d.className='wd-anim';d.innerHTML=t;var h=sec.querySelector('h2')||sec.firstElementChild;if(h)h.insertAdjacentElement('afterend',d);else sec.prepend(d)})});
+document.querySelectorAll('button').forEach(function(b){if(/paus|pause|movimento|motion/i.test(b.textContent+' '+(b.getAttribute('aria-label')||'')))b.addEventListener('click',function(){document.documentElement.classList.toggle('wd-paused')})});}
+new MutationObserver(run).observe(document.body,{childList:true,subtree:true});run();setTimeout(run,2000);})();
