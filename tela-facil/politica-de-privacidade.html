@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — Tela Fácil</title>
+  <style>
+    :root { --bg: #FFF8EC; --card: #FFFFFF; --primary: #7A3E00; --text: #1F1B16; --muted: #5C534A; --border: #E5D7C3; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 24px 16px; }
+    main { max-width: 780px; margin: 0 auto; background: var(--card); border: 2px solid var(--border); border-radius: 16px; padding: 32px; }
+    h1 { color: var(--primary); font-size: 1.9rem; margin-top: 0; }
+    h2 { color: var(--primary); font-size: 1.25rem; margin-top: 28px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    a { color: var(--primary); font-weight: 600; }
+    ul { padding-left: 20px; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 24px; }
+    footer { margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Política de Privacidade — Tela Fácil</h1>
+    <p class="meta"><strong>Aplicativo:</strong> Tela Fácil — Launcher Sênior (<code>com.telafacil.launcher</code>)<br>
+    <strong>Última atualização:</strong> 28 de dezembro de 2026<br>
+    <strong>Contato:</strong> <a href="mailto:washingtonwdc@gmail.com">washingtonwdc@gmail.com</a></p>
+
+    <p>O <strong>Tela Fácil</strong> é um aplicativo de tela inicial (launcher) gratuito, sem anúncios, projetado para oferecer acessibilidade, segurança e facilidade de uso a idosos, pessoas com baixa visão ou dificuldades motoras. Esta política explica, de forma simples e transparente, como os dados são tratados em conformidade com a LGPD (Lei nº 13.709/2018) e as políticas do Google Play.</p>
+
+    <h2>1. Princípio de privacidade local</h2>
+    <p>Não exigimos criação de conta nem login. Os seus dados de uso pessoal — contatos favoritos, lembretes de medicamentos, fotos das caixas de remédios, atalhos da tela inicial, configurações visuais e PIN da família — são armazenados <strong>localmente no próprio aparelho</strong>, sem backup automático em nuvem (<code>allowBackup="false"</code>).</p>
+
+    <h2>2. Permissões utilizadas e finalidades</h2>
+    <ul>
+      <li><strong>Aplicativos instalados (<code>QUERY_ALL_PACKAGES</code>):</strong> usada exclusivamente porque o Tela Fácil é uma tela inicial padrão (launcher), permitindo listar e abrir os aplicativos instalados no aparelho.</li>
+      <li><strong>Telefone e Contatos (<code>CALL_PHONE</code>, <code>READ_CONTACTS</code>):</strong> permite fazer ligações diretas pelo discador ampliado, exibir contatos favoritos com foto e selecionar o contato de emergência (SOS).</li>
+      <li><strong>Localização (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong> usada somente quando o usuário aciona o botão de emergência (SOS) ou quando um familiar autorizado solicita a localização via comando protegido por senha, gerando um link do Google Maps enviado ao contato de confiança.</li>
+      <li><strong>Envio de SMS (<code>SEND_SMS</code>):</strong> usada exclusivamente para enviar o alerta de emergência SOS com localização ao contato configurado pelo usuário. O aplicativo <strong>não lê</strong> a caixa de mensagens (<code>READ_SMS</code> não é solicitada) e <strong>não</strong> é um leitor de SMS.</li>
+      <li><strong>Câmera (<code>CAMERA</code>):</strong> usada para o recurso de Lupa Digital e para registrar opcionalmente a foto da caixa de um medicamento.</li>
+      <li><strong>Serviços em primeiro plano (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>) e alerta em tela cheia (<code>USE_FULL_SCREEN_INTENT</code>):</strong> usados apenas quando ativados pelo usuário ou cuidador para (a) monitoramento opcional de queda por acelerômetro com abertura imediata da tela SOS (<code>CATEGORY_ALARM</code>) e (b) tela de bloqueio sênior opcional.</li>
+      <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> usada para lembretes de medicamentos, monitoramento de queda e alertas de bateria baixa.</li>
+    </ul>
+
+    <h2>3. Anúncios e compartilhamento com terceiros</h2>
+    <p>O Tela Fácil <strong>não exibe anúncios</strong>, <strong>não vende dados pessoais</strong> e <strong>não utiliza o ID de publicidade (AD_ID)</strong>.</p>
+    <p>O aplicativo não envia seus contatos, mensagens, remédios ou localização para servidores externos. Caso uma versão futura habilite serviços de diagnóstico técnico (como Firebase Crashlytics), esses dados são limitados a relatórios técnicos de falha criptografados em trânsito, sem conteúdo pessoal.</p>
+
+    <h2>4. Segurança</h2>
+    <p>Os dados permanecem no armazenamento interno privado do aplicativo no sistema Android. A Área da Família e as configurações sensíveis podem ser protegidas por um PIN escolhido pelo responsável.</p>
+
+    <h2>5. Exclusão de dados e direitos do titular</h2>
+    <p>Você pode excluir qualquer dado (contatos favoritos, remédios, lembretes, atalhos ou PIN) diretamente dentro do aplicativo ou apagar tudo desinstalando o Tela Fácil / limpando os dados em <em>Configurações do Android &gt; Apps &gt; Tela Fácil &gt; Armazenamento</em>. Veja as instruções completas na nossa <a href="./exclusao-de-dados.html">página de Exclusão de Dados</a>.</p>
+
+    <h2>6. Público-alvo</h2>
+    <p>Este aplicativo é destinado a usuários adultos e cuidadores (18+) e não coleta intencionalmente dados de crianças.</p>
+
+    <h2>7. Alterações nesta política</h2>
+    <p>Podemos atualizar esta Política de Privacidade para refletir melhorias no aplicativo ou exigências legais. A data de última atualização será sempre exibida no topo desta página.</p>
+
+    <h2>8. Contato</h2>
+    <p>Em caso de dúvidas sobre privacidade ou proteção de dados, entre em contato pelo e-mail: <a href="mailto:washingtonwdc@gmail.com">washingtonwdc@gmail.com</a>.</p>
+
+    <footer>
+      Tela Fácil — Launcher Sênior (<code>com.telafacil.launcher</code>) • <a href="./exclusao-de-dados.html">Exclusão de Dados</a>
+    </footer>
+  </main>
+</body>
+</html>
