@@ -283,3 +283,5 @@ a.index-card-link:hover .index-meta::after{opacity:1;transform:translate(2px,-2p
   .modal-footer-url{justify-content:center}
   .modal-cta-btn{width:100%}
 }
+
+#contato .contact-center .wd-anim{margin:12px auto 18px;width:min(340px,100%)}
