@@ -191,3 +191,25 @@ a.index-card-link:hover .index-meta::after{opacity:1;transform:translate(2px,-2p
   .btn-pill,.menu-nav a{min-height:44px;display:inline-flex;align-items:center}
   .icon-pill{min-width:40px;min-height:40px}
 }
+
+/* --- Terminal Build Success Lottie inside #contato .together-card --- */
+.together-card{display:grid;grid-template-columns:minmax(0,1.35fr) auto;grid-template-areas:"title anim" "labels anim";align-items:center;column-gap:28px;row-gap:10px;max-width:680px;text-align:left;padding:24px 30px}
+.together-card .together-top{grid-area:title;align-self:end;margin:0;line-height:1.15}
+.together-card .together-labels{grid-area:labels;align-self:start;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:4px 8px;padding:0;line-height:1.3;font-size:clamp(1.05rem,1.45vw,1.18rem)}
+.together-card .together-labels span:not(:last-child)::after{content:" ·";color:rgba(30,39,71,.45);margin-left:4px}
+.terminal-stage{grid-area:anim;position:relative;width:190px;aspect-ratio:1 / 1;justify-self:center;overflow:hidden;border-radius:12px}
+.terminal-fallback{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;transition:opacity .28s ease}
+.terminal-stage.is-ready .terminal-fallback{opacity:0;pointer-events:none}
+.terminal-lottie-layer{position:absolute;inset:0;width:100%;height:100%;opacity:0;transition:opacity .28s ease}
+.terminal-stage.is-ready .terminal-lottie-layer{opacity:1}
+.terminal-lottie-layer svg{width:100%!important;height:100%!important;display:block}
+@media(max-width:680px){
+  .together-card{grid-template-columns:1fr;grid-template-areas:"title" "anim" "labels";justify-items:center;text-align:center;row-gap:12px;padding:22px 18px 18px}
+  .together-card .together-top{align-self:center}
+  .together-card .together-labels{justify-content:center}
+  .terminal-stage{width:176px}
+}
+@media(prefers-reduced-motion:reduce){
+  .terminal-lottie-layer{display:none!important}
+  .terminal-stage .terminal-fallback{opacity:1!important}
+}
