@@ -2,7 +2,7 @@
   var map = {
     sobre: '/animations/timeline.svg',
     especialidades: '/animations/network.svg',
-    metodo: '/animations/launch.svg?v=2',
+    'como-eu-trabalho': '/animations/launch.svg?v=2',
     notas: '/animations/robot-ai.svg',
     projetos: '/animations/projects.svg',
     contato: '/animations/contact.svg'
