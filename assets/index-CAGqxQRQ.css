@@ -105,3 +105,9 @@
 #sobre,#metodo,#notas{background:#ffffff}
 #contato .contact-center{margin-bottom:clamp(1.25rem,2.5vw,2rem)}
 #contato .together-card{margin-bottom:0}
+
+/* --- Final polish: compact project covers + external link arrow --- */
+.project-polaroid{padding:12px 12px 16px;gap:10px}
+.project-cover{height:auto;min-height:112px;padding:14px 16px;gap:16px}
+.project-date.is-external::after{content:" ↗";display:inline-block;font-family:var(--font-sans);font-size:.8em;margin-left:2px;transition:transform .18s ease}
+.project-polaroid:hover .project-date.is-external::after{transform:translate(2px,-2px)}
