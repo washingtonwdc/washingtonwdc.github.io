@@ -1,7 +1,7 @@
 (function () {
   var map = {
     sobre: '/animations/timeline.svg',
-    atuacao: '/animations/network.svg',
+    especialidades: '/animations/network.svg',
     metodo: '/animations/launch.svg?v=2',
     notas: '/animations/robot-ai.svg',
     projetos: '/animations/projects.svg',
@@ -15,7 +15,7 @@
     '.wd-paused .wd-anim *{animation-play-state:paused!important}' +
     '.modal-backdrop{z-index:9999!important}' +
     '.modal-card .icon-pill{position:relative;z-index:10000;pointer-events:auto;min-width:44px;min-height:44px}' +
-    '#atuacao h3{padding-right:64px}';
+    '#especialidades h3{padding-right:64px}';
   document.head.appendChild(st);
 
   var mq = matchMedia('(prefers-reduced-motion: reduce)');
