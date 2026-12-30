@@ -9,7 +9,8 @@
   };
   var st = document.createElement('style');
   st.textContent =
-    '.wd-anim{width:180px;max-width:55vw;height:auto;display:block;margin:14px 0}' +
+    '.wd-anim{width:min(320px,100%);max-width:100%;height:auto;display:block;margin:14px 0}' +
+    '.wd-anim svg{width:100%;max-width:100%;height:auto;display:block}' +
     '.wd-anim *{animation-duration:8s!important}' +
     '.wd-paused .wd-anim *{animation-play-state:paused!important}' +
     '.modal-backdrop{z-index:9999!important}' +

@@ -111,3 +111,9 @@
 .project-cover{height:auto;min-height:112px;padding:14px 16px;gap:16px}
 .project-date.is-external::after{content:" ↗";display:inline-block;font-family:var(--font-sans);font-size:.8em;margin-left:2px;transition:transform .18s ease}
 .project-polaroid:hover .project-date.is-external::after{transform:translate(2px,-2px)}
+
+/* --- Framing fixes: responsive .wd-anim SVGs + clean Section 03 tape clearance --- */
+.wd-anim{width:min(320px,100%);max-width:100%}
+.wd-anim svg{width:100%;max-width:100%;height:auto;display:block}
+.practice-tape{top:-6px;right:-16px}
+.practice-note-title{padding-right:0}
