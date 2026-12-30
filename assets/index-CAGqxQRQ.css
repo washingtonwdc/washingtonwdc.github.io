@@ -213,3 +213,7 @@ a.index-card-link:hover .index-meta::after{opacity:1;transform:translate(2px,-2p
   .terminal-lottie-layer{display:none!important}
   .terminal-stage .terminal-fallback{opacity:1!important}
 }
+
+/* Hide empty gap when modal screenshot/impact are absent */
+.modal-shot{width:100%;height:auto;aspect-ratio:16 / 9;object-fit:cover;border-radius:10px;border:1px solid rgba(30,36,59,.14);margin:4px 0 18px;display:block}
+.modal-case-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
