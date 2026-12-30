@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 644" width="1080" height="644" fill="none" aria-hidden="true">
+  <!-- Fallback estático da animação Chatbot (mesma paleta recolorida) -->
+  <rect x="330" y="96" width="600" height="420" rx="22" fill="#fffdf9" stroke="#1e2747" stroke-width="10"/>
+  <path d="M330 118c0-12.15 9.85-22 22-22h556c12.15 0 22 9.85 22 22v56H330v-56z" fill="#b5371f" stroke="#1e2747" stroke-width="10"/>
+  <circle cx="380" cy="135" r="10" fill="#fffdf9"/>
+  <circle cx="416" cy="135" r="10" fill="#dbe9ec"/>
+  <circle cx="452" cy="135" r="10" fill="#89b0bc"/>
+  <!-- Linhas de chat -->
+  <rect x="392" y="232" width="290" height="58" rx="16" fill="#dbe9ec" stroke="#1e2747" stroke-width="7"/>
+  <rect x="424" y="255" width="150" height="12" rx="6" fill="#1e2747"/>
+  <rect x="556" y="324" width="312" height="58" rx="16" fill="#b5371f" stroke="#1e2747" stroke-width="7"/>
+  <rect x="590" y="347" width="176" height="12" rx="6" fill="#fffdf9"/>
+  <rect x="392" y="416" width="220" height="54" rx="16" fill="#dbe9ec" stroke="#1e2747" stroke-width="7"/>
+  <circle cx="458" cy="443" r="8" fill="#1e2747"/>
+  <circle cx="496" cy="443" r="8" fill="#1e2747"/>
+  <circle cx="534" cy="443" r="8" fill="#1e2747"/>
+  <!-- Cabeça de robô -->
+  <line x1="258" y1="226" x2="258" y2="278" stroke="#1e2747" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="258" cy="214" r="18" fill="#b5371f" stroke="#1e2747" stroke-width="8"/>
+  <rect x="134" y="278" width="248" height="200" rx="48" fill="#89b0bc" stroke="#1e2747" stroke-width="10"/>
+  <rect x="104" y="346" width="30" height="68" rx="12" fill="#1e2747"/>
+  <rect x="382" y="346" width="30" height="68" rx="12" fill="#1e2747"/>
+  <rect x="170" y="320" width="176" height="106" rx="28" fill="#1e2747"/>
+  <circle cx="222" cy="373" r="18" fill="#fffdf9"/>
+  <circle cx="294" cy="373" r="18" fill="#fffdf9"/>
+  <path d="M236 402c12 10 32 10 44 0" stroke="#dbe9ec" stroke-width="7" stroke-linecap="round"/>
+  <!-- Base -->
+  <rect x="198" y="492" width="120" height="24" rx="12" fill="#1e2747"/>
+</svg>
