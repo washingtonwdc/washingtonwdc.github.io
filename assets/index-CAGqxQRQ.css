@@ -121,3 +121,15 @@
 /* --- Anchor scroll offset below sticky header --- */
 html{scroll-padding-top:80px}
 section[id]{scroll-margin-top:80px}
+
+/* --- Final UX package --- */
+@media(min-width:901px){
+  .hero-section{padding:clamp(10px,1.8vh,22px) 0 clamp(10px,1.8vh,20px)}
+  .hero-title{margin:0 0 clamp(8px,1.4vh,14px)}
+  .hero-lead{margin:0 0 clamp(10px,1.6vh,16px)}
+}
+#visao .accent-word{margin-right:-0.05em}
+a.index-card-link{text-decoration:none;color:inherit;cursor:pointer;display:flex;flex-direction:column;justify-content:space-between}
+a.index-card-link .index-meta::after{content:" ↗";display:inline-block;opacity:.45;margin-left:3px;transition:transform .18s ease,opacity .18s ease}
+a.index-card-link:hover .index-meta::after{opacity:1;transform:translate(2px,-2px)}
+#contato .btn-copy-email.is-copied{border-color:#25d366;color:#b8f5d0;background:rgba(37,211,102,.12)}
