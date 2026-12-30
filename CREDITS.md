@@ -1,6 +1,6 @@
 # Créditos e Licenças de Animações
 
-## Chatbot Animation (Hero)
+## Chatbot Animation (Hero e Contato)
 - **Nome:** Chatbot Animation
 - **Autor:** Abdul Latif
 - **Origem:** https://lottiefiles.com/free-animation/chatbot-animation-GcVUvMNrD3

@@ -1,6 +1,7 @@
 (function () {
   var PLAYER_SRC = '/assets/vendor/lottie_light.min.js';
   var mq = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+  var jsonCache = {};
 
   function prefersReduced() {
     return !!(mq && mq.matches);
@@ -18,7 +19,7 @@
 
     while (offset + 30 <= bytes.length) {
       var sig = view.getUint32(offset, true);
-      if (sig !== 0x04034b50) break; // local file header
+      if (sig !== 0x04034b50) break;
       var method = view.getUint16(offset + 8, true);
       var compSize = view.getUint32(offset + 18, true);
       var nameLen = view.getUint16(offset + 26, true);
@@ -30,21 +31,33 @@
       if (name.startsWith('animations/') && name.endsWith('.json')) {
         var compressed = bytes.subarray(dataStart, dataEnd);
         if (method === 0) {
-          return JSON.parse(decoder.decode(compressed));
+          return decoder.decode(compressed);
         }
         if (method === 8) {
           var ds = new DecompressionStream('deflate-raw');
           var writer = ds.writable.getWriter();
           writer.write(compressed);
           writer.close();
-          var text = await new Response(ds.readable).text();
-          return JSON.parse(text);
+          return await new Response(ds.readable).text();
         }
         throw new Error('Unsupported zip method: ' + method);
       }
       offset = dataEnd;
     }
     throw new Error('No animation JSON found in .lottie archive');
+  }
+
+  // Cache raw JSON text per URL so multiple stages fetch & decompress only once
+  function getAnimationJsonText(src) {
+    if (!jsonCache[src]) {
+      jsonCache[src] = fetch(src)
+        .then(function (r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.arrayBuffer();
+        })
+        .then(extractLottieJson);
+    }
+    return jsonCache[src];
   }
 
   function loadScript(src) {
@@ -81,7 +94,8 @@
       return (
         prefersReduced() ||
         document.documentElement.classList.contains('wd-paused') ||
-        stage.classList.contains('is-paused')
+        stage.classList.contains('is-paused') ||
+        !!stage.closest('.is-paused')
       );
     }
 
@@ -94,20 +108,14 @@
       }
     }
 
-    Promise.all([
-      loadScript(PLAYER_SRC),
-      fetch(src).then(function (r) {
-        if (!r.ok) throw new Error('HTTP ' + r.status);
-        return r.arrayBuffer();
-      })
-    ])
-      .then(async function (results) {
+    Promise.all([loadScript(PLAYER_SRC), getAnimationJsonText(src)])
+      .then(function (results) {
         var lottie = results[0];
-        var buf = results[1];
+        var rawText = results[1];
         if (!lottie || prefersReduced()) return;
 
-        var data = await extractLottieJson(buf);
-        if (prefersReduced()) return;
+        // Parse fresh copy per stage so lottie-web never shares mutable object references
+        var data = JSON.parse(rawText);
 
         var layer = document.createElement('div');
         layer.className = 'chatbot-lottie-layer';
@@ -164,8 +172,10 @@
   }
 
   function scan() {
-    var stage = document.querySelector('.chatbot-stage[data-lottie-src]');
-    if (stage) initStage(stage);
+    var stages = document.querySelectorAll('.chatbot-stage[data-lottie-src]');
+    for (var i = 0; i < stages.length; i++) {
+      initStage(stages[i]);
+    }
   }
 
   function schedule() {
@@ -182,13 +192,7 @@
     schedule();
   }
 
-  // In case React mounts the hero after DOMContentLoaded
-  var bodyObserver = new MutationObserver(function () {
-    var stage = document.querySelector('.chatbot-stage[data-lottie-src]');
-    if (stage && stage.dataset.lottieInit !== '1') {
-      initStage(stage);
-      bodyObserver.disconnect();
-    }
-  });
+  // Catch stages mounted lazily after initial load (keeps watching safely, idempotent per stage)
+  var bodyObserver = new MutationObserver(scan);
   bodyObserver.observe(document.documentElement, { childList: true, subtree: true });
 })();

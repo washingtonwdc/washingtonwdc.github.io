@@ -209,3 +209,11 @@ a.index-card-link:hover .index-meta::after{opacity:1;transform:translate(2px,-2p
   .chatbot-lottie-layer{display:none!important}
   .chatbot-stage .chatbot-fallback{opacity:1!important}
 }
+
+/* --- Chatbot Lottie inside #contato .together-card --- */
+.together-card .together-lottie{width:100%;max-width:290px;aspect-ratio:1080 / 644;margin:10px auto 12px}
+.together-card .together-labels{flex-wrap:wrap;justify-content:center;gap:6px 18px}
+@media(max-width:680px){
+  .together-card{padding:20px 18px 16px}
+  .together-card .together-lottie{max-width:240px;margin:8px auto 10px}
+}
