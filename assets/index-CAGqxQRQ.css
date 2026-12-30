@@ -117,3 +117,7 @@
 .wd-anim svg{width:100%;max-width:100%;height:auto;display:block}
 .practice-tape{top:-6px;right:-16px}
 .practice-note-title{padding-right:0}
+
+/* --- Anchor scroll offset below sticky header --- */
+html{scroll-padding-top:80px}
+section[id]{scroll-margin-top:80px}
