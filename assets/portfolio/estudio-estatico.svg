@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" role="img" aria-labelledby="title desc">
+<title id="title">Estúdio retrô</title>
+<desc id="desc">Um computador azul sorridente com um gato dormindo sobre o monitor, teclado, caneca e planta.</desc>
+<defs>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#19191c"/></pattern>
+  <pattern id="keys" width="16" height="12" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="13" height="9" rx="2" fill="#fff8eb" stroke="#19191c" stroke-width="1.8"/></pattern>
+  <clipPath id="screen"><path d="M164 132Q160 119 181 115L336 108Q355 107 354 127L346 230Q345 245 328 245L174 240Q157 239 158 221Z"/></clipPath>
+</defs>
+<style>
+.ink{stroke:#19191c;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.paper{fill:#fff8eb}.blue{fill:#2149ee}.line{fill:none}
+.eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+.steam{animation:steam 3s ease-in-out infinite;transform-origin:83px 293px}
+.spark{animation:twinkle 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.spark2{animation-delay:1.3s}
+.cat{animation:breathe 4s ease-in-out infinite;transform-origin:300px 100px}
+@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
+@keyframes steam{0%,100%{opacity:.55;transform:translateY(0)}50%{opacity:1;transform:translateY(-6px)}}
+@keyframes twinkle{0%,100%{opacity:.55;transform:scale(.85)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.985)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g class="ink">
+<g class="spark blue"><path d="m75 105 25 17-5 8-28-12Z"/><path d="m76 140 23 4-2 8-25-1Z"/></g>
+<g class="spark spark2 blue"><path d="m468 57 19-27 9 7-15 29Z"/><path d="m484 75 33-18 5 10-32 17Z"/></g>
+<g class="spark paper"><path d="m112 38 5 15 14 5-14 5-5 15-5-15-14-5 14-5Z"/></g>
+<g class="spark spark2 paper"><path d="m523 112 4 12 12 4-12 4-4 12-4-12-12-4 12-4Z"/></g>
+<!-- Monitor case -->
+<path class="paper" d="m359 105 57 25q12 5 12 20l-9 94-62 27-24-16Z"/>
+<path fill="url(#dots)" stroke="none" d="m374 119 42 20-8 95-51 25Z"/>
+<path class="line" d="m400 159-5 49m13-44-5 41m13-37-5 33"/>
+<path class="paper" d="m145 107 203-13q30-2 32 24l-10 122q-2 24-23 25l-196-8q-24-1-23-24l5-102q1-20 12-24Z"/>
+<path fill="#19191c" d="M155 130q-2-18 25-22l157-8q26-2 25 24l-8 108q-2 20-25 20l-159-5q-22-1-20-24Z"/>
+<g clip-path="url(#screen)" stroke="none">
+<path class="blue" d="M150 104h216v150H150z"/>
+<path fill="#fff8eb" opacity=".8" d="m178 131 29-7-23 26-15 2Z"/>
+<path fill="url(#dots)" opacity=".55" d="m290 245 64-67-7 75Z"/>
+<g fill="#fff8eb" class="eyes"><path d="M219 154h12l-2 25h-12zm54-2h12l-2 25h-12z"/></g>
+<path fill="#fff8eb" d="M200 194h13v8h12v7h51v-7h12v-8h12v15h-13v8h-65v-8h-12v-7h-10Z"/>
+</g>
+<path class="line" d="m163 250 95 5m73-1 14 1"/><rect class="paper" x="326" y="250" width="18" height="6" rx="2"/>
+<!-- Computer base -->
+<path class="paper" d="m202 260 128 6 19 16-162 2Z"/>
+<path class="paper" d="m131 291 217-16 58 22-211 24Z"/>
+<path class="paper" d="m131 291 218 19 1 62-217-24Z"/>
+<path class="paper" d="m350 310 56-13-4 57-52 18Z"/>
+<path fill="url(#dots)" stroke="none" d="m355 315 45-12-4 45-41 15Z"/>
+<path class="line" d="m148 308 40 4m-40 4 40 4m-40 4 40 4m-40 4 40 4"/>
+<path class="paper" d="m220 313 85 7v24l-85-8Z"/><path fill="#19191c" d="m230 326 64 6-9 4-55-6Z"/>
+<rect class="paper" x="317" y="327" width="13" height="11" rx="2"/>
+<!-- Sleeping cat -->
+<g class="cat">
+<path fill="#19191c" d="M164 96q-18-19-10-45l-4-31 29 16q16-8 29-8l20-24 10 28q41-28 84-18 51 7 63 43 25 14 30 43 6 27-13 49-9 10-17 1-6-7 1-20 12-24-8-37-22-8-43-5l-115 13q-24 8-46-2Z"/>
+<path fill="url(#dots)" stroke="none" d="M275 25q69-16 99 32l-13 3q-33-31-86-23Z"/>
+<g fill="#fff8eb" stroke="none"><path d="m158 29 18 12-15 12Z"/><path d="m225 14 6 22-15-5Z"/></g>
+<g class="line" stroke="#fff8eb" stroke-width="3.5"><path d="M170 69q9 11 18 0m18-3q10 10 19-3m-32 17 5 4 5-5m-34-1-19 4m81-9 18-3m35-16q10-22 32-28"/></g>
+<g fill="#fff8eb"><path d="M179 97q-1-13 11-15 13 0 16 13Z"/><path d="M210 96q0-15 13-16 14 1 17 13Z"/></g>
+</g>
+<!-- Mug -->
+<g class="steam line" stroke-width="3"><path d="M77 286q-12-11 0-25t1-22m13 47q-9-10 0-21t2-17"/></g>
+<path class="blue" d="M46 306q-21-2-21 20t23 20l4-10q-17 1-17-11t15-9Z"/>
+<path class="blue" d="M45 302h60l-5 49q-2 11-26 12-24-1-26-11Z"/>
+<ellipse class="paper" cx="75" cy="302" rx="30" ry="8"/><ellipse fill="#19191c" cx="75" cy="302" rx="22" ry="3"/>
+<!-- Plant -->
+<path class="paper" d="m474 298 57 1-7 56q-20 11-43 0Z"/><ellipse class="paper" cx="502" cy="298" rx="30" ry="9"/>
+<g class="line"><path d="M503 294q-3-61-22-78m22 77q5-60 29-89m-29 86q-9-37-37-45"/></g>
+<g class="blue"><path d="M502 248q-38-6-43-44 37 0 43 44Z"/><path d="M512 229q-8-37 38-46-1 39-38 46Z"/><path d="M496 272q-35 1-50-32 35-4 50 32Z"/><path d="M511 264q11-39 48-35-8 33-48 35Z"/></g>
+<!-- Mouse cable and keyboard -->
+<path class="line" d="M394 340q54 3 40 26t19 26l27 1"/>
+<path fill="#19191c" d="m112 344 231 28-19 54-249-36Z"/>
+<path class="paper" d="m109 337 231 28-19 53-249-36Z"/>
+<path fill="url(#keys)" d="m112 344 217 26-15 36-226-30Z" stroke-width="2"/>
+<path class="paper" d="M458 390q18-21 42-8 21 10 22 28-8 16-35 12-29-4-29-32Z"/>
+<path class="blue" d="M460 397q14 16 60 15-8 15-33 11-25-4-27-26Z"/>
+<path class="line" d="m481 381 12 19m-29-8 29 8 23-4"/>
+</g>
+<style>*{animation:none!important}</style></svg>
