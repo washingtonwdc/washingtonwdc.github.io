@@ -67,6 +67,7 @@ h1 em svg{position:absolute;bottom:-.18em;left:22%;width:77%;height:.195em;fill:
 .intro strong{color:var(--ink);font-weight:750}
 .actions{column-gap:clamp(22px,2.3vw,34px);row-gap:14px;margin-top:30px;flex-wrap:wrap}
 .actions .btn{margin-right:5px}
+.cv-link{font-weight:650;min-height:44px;align-content:center;text-decoration:underline;text-underline-offset:4px}
 .social{gap:8px;font-size:1rem;font-weight:660;letter-spacing:-.02em;min-height:44px}
 .social svg{width:21px;height:21px}
 .drawing{position:relative;justify-self:end;width:100%;max-width:530px;isolation:isolate}
@@ -130,6 +131,10 @@ dialog img{max-height:25vh;object-fit:contain}
 dialog .project-info{padding:28px}
 dialog h3{font-size:2rem}
 .more p{margin:12px 0 20px}
+.case-study{display:grid;gap:15px;margin:18px 0 24px}
+.case-study div{border-left:3px solid var(--blue);padding-left:14px}
+.case-study dt{font:700 .96rem/1.4 DM,Arial,sans-serif;letter-spacing:0;color:var(--blue)}
+.case-study dd{font-size:1rem;line-height:1.55;margin-top:3px;color:var(--muted)}
 
 /* Perfil e contato */
 .about{background:#eef1fe;border-block:1px solid #d4d9ed}
