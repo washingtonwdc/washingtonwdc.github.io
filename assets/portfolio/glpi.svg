@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 212" stroke="#17181c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 212" stroke="#17181c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"><style>.motion-art{transform-box:fill-box;transform-origin:center;animation:motion-glpi 5s ease-in-out infinite}@keyframes motion-glpi{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}@media(prefers-reduced-motion:reduce){.motion-art{animation:none!important}}</style><g class="motion-art">
 <defs><pattern id="dots" width="4.5" height="4.5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".88" stroke="none" fill="#16191e"/></pattern></defs>
 <path d="m62 50 3.5 10.5L76 64l-10.5 3.5L62 78l-3.5-10.5L48 64l10.5-3.5ZM319 40l2.5 7.5L329 50l-7.5 2.5L319 60l-2.5-7.5L309 50l7.5-2.5Z" fill="#fffaf1" stroke-width="2.5"/>
 <path d="M42 146v12m-6-6h12m281 7v12m-6-6h12" stroke-width="2.4"/>
 <g transform="rotate(-5 190 110)"><rect x="96" y="46" width="205" height="135" rx="12" fill="#171717"/><rect x="90" y="40" width="205" height="135" rx="12" fill="#fffaf1"/><path d="M90 64h205"/><path stroke-width="6" d="M105 52h.2m11 0h.2m11 0h.2"/>
 <path d="M117 104V86h23m99 0h23v18m-145 26v18h23m99 0h23v-18" stroke="#1b4eef" stroke-width="5"/>
 <path d="M136 98v38m8-38v38m6-38v38m13-38v38m9-38v38m14-38v38m7-38v38m5-38v38m15-38v38m10-38v38m6-38v38m11-38v38" stroke-width="4.6"/><path d="M112 116h154" stroke="#f45d35" stroke-width="5"/></g><circle cx="284" cy="148" r="32" fill="#171717"/><circle cx="281" cy="144" r="32" fill="#76d9ac"/><path d="M267 144l10 10 19-22" stroke-width="6"/>
-</svg>
+</g></svg>

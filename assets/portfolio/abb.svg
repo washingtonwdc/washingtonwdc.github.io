@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 212" stroke="#17181c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 212" stroke="#17181c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"><style>.motion-art{transform-box:fill-box;transform-origin:center;animation:motion-abb 5s ease-in-out infinite}@keyframes motion-abb{0%,100%{transform:rotate(0deg)}50%{transform:rotate(2deg)}}@media(prefers-reduced-motion:reduce){.motion-art{animation:none!important}}</style><g class="motion-art">
 <defs><pattern id="dots" width="4.5" height="4.5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".88" stroke="none" fill="#16191e"/></pattern></defs>
 <path d="m62 50 3.5 10.5L76 64l-10.5 3.5L62 78l-3.5-10.5L48 64l10.5-3.5ZM319 40l2.5 7.5L329 50l-7.5 2.5L319 60l-2.5-7.5L309 50l7.5-2.5Z" fill="#fffaf1" stroke-width="2.5"/>
 <path d="M42 146v12m-6-6h12m281 7v12m-6-6h12" stroke-width="2.4"/>
 <g transform="rotate(10 190 112)"><rect x="147" y="20" width="97" height="179" rx="17" fill="#191a1e"/><rect x="141" y="15" width="97" height="179" rx="17" fill="#fffaf1"/><rect x="149" y="35" width="81" height="136" rx="5" fill="#2350ef"/><path d="M179 25h21m-15 157h10" stroke-width="4"/><circle cx="189" cy="87" r="33" fill="#fffaf1"/><path d="M189 69v22" stroke-width="7"/><circle cx="189" cy="103" r="2.5" fill="#16191e"/><rect x="160" y="133" width="59" height="21" rx="10" fill="#ff794b"/></g><path d="M109 132q-17-22 3-45m-19 60q-30-33 0-73m172 10q15 22-1 41m17-53q25 35-2 68" stroke-width="5"/>
-</svg>
+</g></svg>

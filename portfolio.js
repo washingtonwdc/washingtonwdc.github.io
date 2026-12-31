@@ -117,7 +117,19 @@
   });
   for (const [selector,cls] of [['#size','large'],['#pause','paused']]) {
     const control = one(selector);
-    control.addEventListener('click', () => control.setAttribute('aria-pressed',String(root.classList.toggle(cls))));
+    control.addEventListener('click', () => {
+      const enabled = root.classList.toggle(cls);
+      control.setAttribute('aria-pressed',String(enabled));
+      if (cls === 'paused') {
+        const image = one('#hero-art');
+        image.src = 'assets/portfolio/estudio-' + (enabled ? 'estatico' : 'animado') + '.svg';
+        all('.project .art img').forEach(art => {
+          const base = art.getAttribute('src').replace(/-estatico\.svg$|\.svg$/, '');
+          art.src = base + (enabled ? '-estatico' : '') + '.svg';
+        });
+        if (dialog.open) dialog.close();
+      }
+    });
   }
 
   copy.addEventListener('click', async () => {
